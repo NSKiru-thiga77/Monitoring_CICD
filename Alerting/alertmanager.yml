@@ -1,3 +1,5 @@
+global:
+  slack_api_url: '${SLACK_WEBHOOK_URL}'
 route:
   receiver: "slack-notifications"
 
