@@ -36,5 +36,7 @@ services:
   alertmanager:
     image: prom/alertmanager:latest
     ports: ["9093:9093"]
+    environment:
+      - SLACK_WEBHOOK_URL=${SLACK_WEBHOOK_URL}
     volumes:
       - ./alertmanager.yml:/etc/alertmanager/alertmanager.yml
